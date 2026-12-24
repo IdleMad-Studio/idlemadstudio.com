@@ -26,7 +26,7 @@
 
 <main class="wrap prose">
   <h1>ListenEasy Privacy Policy</h1>
-  <p class="date">Effective date: 2026-11-10</p>
+  <p class="date">Effective date: 2026-12-19</p>
 
   <p class="summary">ListenEasy is an Android text-to-speech engine. This policy explains what
     information the app handles. In short: ListenEasy works entirely on your device. It has no
@@ -55,13 +55,24 @@
   <h2>No network access</h2>
   <p>ListenEasy does not request the Internet permission and makes no network connections.</p>
 
+  <h2>Optional voice downloads</h2>
+  <p>Some voices, such as the Italian voices, are an optional download. When you tap Download, ListenEasy
+    asks the Google Play Store app on your device to download them, and Google Play puts them in
+    ListenEasy's storage. The download is made by Google Play, under Google's own terms and privacy policy,
+    not by ListenEasy. ListenEasy tells Google Play which voice pack to fetch and nothing about your text,
+    notes or settings. Removing the voices, or uninstalling the app, deletes them.</p>
+
   <h2>Permissions</h2>
   <ul>
     <li><strong>Notifications:</strong> for the optional speech-statistics notification, which you
       turn on, and to show the progress and result of a note's audio file while it is being made.</li>
-    <li><strong>Foreground service (media processing, data sync):</strong> only while making an audio
-      file of a note you chose to share or save as audio, so it keeps going when you leave the app.
-      The work happens on your device and nothing is sent anywhere.</li>
+    <li><strong>Foreground service (media processing, data sync):</strong> while making an audio file
+      of a note you chose to share or save as audio, so it keeps going when you leave the app, and while
+      Google Play's download library moves a voice pack you chose to download into the app's storage.
+      The work happens on your device and ListenEasy sends nothing anywhere.</li>
+    <li><strong>Keep awake and run at startup:</strong> declared by the library Google Play uses to
+      deliver optional voices, so it can finish moving a downloaded voice pack into place, including
+      after the phone restarts. Nothing is sent anywhere.</li>
   </ul>
 
   <h2>What we do not do</h2>

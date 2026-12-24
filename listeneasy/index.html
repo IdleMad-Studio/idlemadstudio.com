@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ListenEasy</title>
-<meta name="description" content="ListenEasy is an offline text-to-speech engine for Android. Natural English voices run on your phone, with no network access and no data collection.">
+<meta name="description" content="ListenEasy is an offline text-to-speech engine for Android. Natural voices in English, Italian and Spanish run on your phone, with no network access and no data collection.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%233730A3'/%3E%3Cpath d='M28 62V54a26 26 0 0 1 52 0v8' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3Crect x='22' y='58' width='14' height='22' rx='5' fill='%23fff'/%3E%3Crect x='72' y='58' width='14' height='22' rx='5' fill='%23fff'/%3E%3Cpath d='M47 50v10M54 44v22M61 50v10' stroke='%23FBBF24' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../site.css">
@@ -33,12 +33,13 @@
     </div>
     <h1>Natural voices for your Android phone, <em>fully offline</em>.</h1>
     <p class="lede">ListenEasy is a text-to-speech engine for Android. It reads your books, articles and
-      notes aloud with natural English voices that run entirely on your phone. Your text never leaves
-      the device.</p>
+      notes aloud with natural voices that run entirely on your phone: 59 in English, with Italian and
+      Spanish voices as optional downloads. Your text never leaves the device.</p>
     <ul class="facts">
       <li>No internet permission</li>
       <li>No accounts, ads or analytics</li>
-      <li>Free software (GPL-3.0)</li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.listeneasy">Get it on Google Play</a></li>
+      <li><a href="https://github.com/IdleMad-Studio/ListenEasy">Open source on GitHub (GPLv3)</a></li>
     </ul>
   </div>
 
@@ -69,19 +70,24 @@
           highlighting each word or sentence as it is spoken.</dd>
       </div>
       <div>
-        <dt>English voices</dt>
-        <dd>US and UK voices plus character voices. Test any of them, pick a default, and tag your
-          favorites.</dd>
+        <dt>59 English voices</dt>
+        <dd>US and UK voices plus character voices. Test any of them at your own speed and pitch,
+          pick a default, and star your favorites.</dd>
+      </div>
+      <div>
+        <dt>Italian and Spanish</dt>
+        <dd>Ten Italian and seven Spanish voices, each language an optional download. Turn on
+          language detection and each text is read by a voice in its own language.</dd>
       </div>
       <div>
         <dt>Notes</dt>
-        <dd>Write or import text and listen to it, share text into the app, or save a note as an
-          audio file.</dd>
+        <dd>Write or import text and listen to it with word highlighting, search your notes, share
+          text into the app, or save a note as an audio file.</dd>
       </div>
       <div>
         <dt>Read aloud from any app</dt>
-        <dd>Select text anywhere, choose <strong>Read aloud</strong>, and it is read at once in a
-          small window.</dd>
+        <dd>Select text anywhere, choose <strong>Read with ListenEasy</strong>, and it is read at
+          once in a small window.</dd>
       </div>
       <div>
         <dt>Word substitutions</dt>
@@ -90,8 +96,8 @@
       </div>
       <div>
         <dt>Per-app settings</dt>
-        <dd>Give each app its own speed and voice, and pause reading with headset or Bluetooth
-          media buttons.</dd>
+        <dd>Give each app its own speed, pitch and voice, and pause reading with headset or
+          Bluetooth media buttons.</dd>
       </div>
       <div>
         <dt>Sleep timer</dt>
@@ -99,8 +105,13 @@
       </div>
       <div>
         <dt>Natural pacing</dt>
-        <dd>Adjustable pauses between sentences and paragraphs, and chapter headings get a longer
-          break.</dd>
+        <dd>Adjustable pauses between sentences and paragraphs, numbers read as words, and a longer
+          break for chapter headings.</dd>
+      </div>
+      <div>
+        <dt>Voice quality</dt>
+        <dd>High for the best sound, Fast for older phones, or Automatic to let ListenEasy choose
+          for yours.</dd>
       </div>
     </dl>
   </section>
@@ -108,11 +119,14 @@
   <section class="section wrap" aria-labelledby="setup">
     <h2 id="setup">Getting started</h2>
     <ol class="steps">
-      <li><span>Open ListenEasy. On <strong>Voices</strong>, tap a voice, then <strong>Test</strong> and
-        <strong>Select</strong> it.</span></li>
+      <li><span>Install ListenEasy from <a href="https://play.google.com/store/apps/details?id=com.listeneasy">Google Play</a>
+        and open it. On <strong>Voices</strong>, tap a voice's play button to hear it, and its
+        <strong>Select</strong> pill to make it the default.</span></li>
       <li><span>In Android's text-to-speech settings, choose <strong>ListenEasy</strong> as the preferred
         engine.</span></li>
       <li><span>Start reading aloud in your app. If it keeps using the previous voice, restart that app.</span></li>
+      <li><span>For Italian or Spanish, download the voices in <strong>Settings</strong>, under
+        <strong>More</strong>.</span></li>
     </ol>
   </section>
 
@@ -120,15 +134,15 @@
     <h2 id="privacy">Private by design</h2>
     <p>Speech is made on your phone, and the app cannot connect to the internet. Your
       settings, rules and notes stay on the device and are not backed up anywhere. Notes you export
-      are encrypted with a password you choose. Read the full
+      are encrypted with a password you choose. The optional Italian and Spanish voices are downloaded
+      by Google Play, not by ListenEasy. Read the full
       <a href="privacy-policy.html">privacy policy</a>.</p>
   </section>
 
   <section class="section wrap" aria-labelledby="requirements">
     <h2 id="requirements">Requirements</h2>
-    <p>Android 8.0 or later, on a phone whose processor supports the ARMv8.2
-      dot-product and half-precision instructions. On phones without them the app reports that no
-      voices are available.</p>
+    <p>Android 8.0 or later, on a 64-bit ARM phone. The Italian and Spanish voices need a processor
+      from about 2019 or later, with the ARMv8.2 dot-product and half-precision instructions.</p>
   </section>
 </main>
 
@@ -136,10 +150,13 @@
   <nav aria-label="Site">
     <a href="../">IdleMad Studio</a>
     <a href="privacy-policy.html">Privacy policy</a>
+    <a href="https://github.com/IdleMad-Studio/ListenEasy">GitHub</a>
     <a href="mailto:contact@idlemadstudio.com">Contact</a>
   </nav>
-  <p>ListenEasy is copyright © 2026 IdleMad Studio, released under the GNU General Public License,
-    version 3 or later. The bundled voices are Phonon 31M (Apache-2.0).</p>
+  <p>ListenEasy is copyright © 2026 IdleMad Studio and is free software, licensed under the
+    <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>, version 3 or later.
+    Its speech models are Kyutai's Pocket TTS (CC BY 4.0), run with xn-ptts, and its voices were
+    made with Phonon 31m, Kokoro-82M and Qwen3-TTS (Apache-2.0).</p>
   <p>Sample text from <cite>Alice's Adventures in Wonderland</cite> by Lewis Carroll (public domain).</p>
 </footer>
 
